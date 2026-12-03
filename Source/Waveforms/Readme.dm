@@ -12,8 +12,8 @@ This folder contains waveform captures from the testbenches for the three projec
 
 | Task | Waveform file | Testbench |
 |---|---|---|
-| Task 1 | `task1_display_waveform.wlf` | `tb_display` |
-| Task 2 | `task2_i2c_waveform.wlf` | `tb_i2c` |
-| Task 3 | `task3_system_waveform.wlf` | `tb_system` |
+| Task 1 | `wave_Task1.wlf` | `tb_display` |
+| Task 2 | `wave_Task2.wlf` | `tb_i2c` |
+| Task 3 | `wave_Task3.wlf` | `tb_system` |
 
 The waveforms are provided as simulation evidence. The corresponding Verilog testbenches and design files are located in the project source folders.
